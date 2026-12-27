@@ -1,0 +1,23 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Local runtime state, credentials, and personal Meta exports
+data/ig_saves.db
+data/ig_saves.db-*
+data/browser_profile/
+data/meta_export/
+data/raw_export/
+data/backups/
+data/logs/
+data/queues/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
